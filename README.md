@@ -22,7 +22,7 @@ Arynwood Technology is creating tools and software solutions for everyone.
 
 A personal AI and creative workspace that runs on your own machine: chat with local models through Ollama, search and remember your own documents, design on a canvas, work with music and video tools, and open your Community spaces, all in one desktop app.
 
-**Where it stands:** v0.5.5 desktop alpha, published November 3, 2026, for Linux x86_64 (AppImage and .deb) and Windows x64. Releases from 0.5.4 on have owner-signed checksums and verified build provenance.
+**Where it stands:** v0.5.6 desktop alpha, published December 26, 2026, for Linux x86_64 (AppImage and .deb) and Windows x64. Releases from 0.5.4 on have owner-signed checksums and verified build provenance.
 
 [Website](https://arynwood.com/mcp/) · [Download](https://github.com/Arynwood-Technology/ArynwoodMCP/releases/latest) · [Documentation](https://github.com/Arynwood-Technology/ArynwoodMCP/blob/main/docs/README.md)
 
