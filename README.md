@@ -22,7 +22,7 @@ Arynwood Technology is creating tools and software solutions for everyone.
 
 A personal AI and creative workspace that runs on your own machine: chat with local models through Ollama, search and remember your own documents, design on a canvas, work with music and video tools, and open your Community spaces, all in one desktop app.
 
-**Where it stands:** v0.5.7 desktop alpha, published December 26, 2026, for Linux x86_64 (AppImage and .deb) and Windows x64. Releases from 0.5.4 on have owner-signed checksums and verified build provenance.
+**Where it stands:** v0.5.8 desktop alpha, published December 27, 2026, for Linux x86_64 (AppImage and .deb) and Windows x64. Releases from 0.5.4 on have owner-signed checksums and verified build provenance.
 
 [Website](https://arynwood.com/mcp/) · [Download](https://github.com/Arynwood-Technology/ArynwoodMCP/releases/latest) · [Documentation](https://github.com/Arynwood-Technology/ArynwoodMCP/blob/main/docs/README.md)
 
@@ -36,7 +36,7 @@ A personal AI and creative workspace that runs on your own machine: chat with lo
 
 Private community software for the people in your life: shared calendars, tasks, lists, notes, files and discussion, by invitation, on a server you control. Arynwood MCP's Community page opens a Grove inside the desktop app.
 
-**Where it stands:** v0.7.5, published November 3, 2026. A one-command installer sets it up on an Ubuntu or Debian server, or it runs on your own Linux or macOS computer. [community.arynwood.com](https://community.arynwood.com) runs on it.
+**Where it stands:** v0.7.7, published December 27, 2026. A one-command installer sets it up on an Ubuntu or Debian server, or it runs on your own Linux or macOS computer. [community.arynwood.com](https://community.arynwood.com) runs on it.
 
 [Website](https://arynwood.com/community/) · [Download](https://github.com/Arynwood-Technology/arynwood-community/releases/latest) · [Install guide](https://github.com/Arynwood-Technology/arynwood-community/blob/main/deploy/README.md)
 
